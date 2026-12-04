@@ -1,0 +1,921 @@
+{
+  "repository": "bench-induction-ai/BenchTasksCollv3",
+  "tasks": [
+    {
+      "task": "activity-logger",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "2ae7ed39-46dc-8396-bee1-01de62bc4e4b",
+      "source_branch": "lueyang-dev",
+      "source_commit": "bf8b9a1d25edd81b158db0bb7f49d8624348e74d",
+      "source_path": "tasks/lueyang/activity-logger",
+      "destination": "tasks/finalpool/activity-logger",
+      "files": {
+        "docs/agent_system_prompt.md": "7a82a562e46f10f38686207de278b025e71ad4ef",
+        "docs/task.md": "07edc9f1cfe064d09b7be11ca2b4734c08576e9f",
+        "docs/user_system_prompt.md": "da1a27fb93161168ecc4eeb7c35643d2b9b36094",
+        "evaluation/main.py": "0f298beb21821c4db21c127480e884e38c18fae4",
+        "initial_workspace/readme.txt": "452e4680c1b6da081ff40b73c7999d3644b92e89"
+      }
+    },
+    {
+      "task": "alert-system",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "2827ed39-46dc-8234-a4b4-81f9662935dd",
+      "source_branch": "yuzhen-dev",
+      "source_commit": "c68265dafe0a0eccc6e183ff96d1a3e5591a3d8b",
+      "source_path": "tasks/yuzhen/alert-system",
+      "destination": "tasks/finalpool/alert-system",
+      "files": {
+        "docs/agent_system_prompt.md": "daf846d28fc258b794e052885d0d782356efceca",
+        "docs/task.md": "eac81c97cd8eebd513af6ca025bf49813ed834d4",
+        "docs/user_system_prompt.md": "4e3eea68322462c2a8b9d5d65be02fd8cf74f23e",
+        "evaluation/main.py": "3ec09e6e52ec5c40eb0399701e631efc1066d054",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "asset-optimizer",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "e467ed39-46dc-83cf-a997-0156f54f111b",
+      "source_branch": "yuxuan-dev",
+      "source_commit": "e82c8295f9506ced6862ab7f39048a731b48beb4",
+      "source_path": "tasks/yuxuan/asset-optimizer",
+      "destination": "tasks/finalpool/asset-optimizer",
+      "files": {
+        "docs/agent_system_prompt.md": "f804ede58fb9fd01292c3bb67a794fcab12a94b8",
+        "docs/task.md": "3fe083333d57ac523223568a0125fc66e06dc852",
+        "evaluation/main.py": "ac0fc2e202ca29d0e061b5fc90be45414099d48d",
+        "groundtruth_workspace/readme.txt": "003bd9662917f7cf5800dc7e2ea77efbad28798f",
+        "initial_workspace/readme.txt": "037e22b77b8fa2fd7f6a2a19cd125dd524fb5072"
+      }
+    },
+    {
+      "task": "backup-utility",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "1f97ed39-46dc-8341-924e-81a1f09599e7",
+      "source_branch": "xiaochen_dev",
+      "source_commit": "20bfc73490dcf4029b92123b6055e076b7eb5dfa",
+      "source_path": "tasks/xiaochen/backup-utility",
+      "destination": "tasks/finalpool/backup-utility",
+      "files": {
+        "docs/agent_system_prompt.md": "860943ea765cc2529954cd0b4970c3ca03cf983d",
+        "docs/task.md": "df94e32a20f60177cdd730f49d29fc3edf8e575e",
+        "evaluation/main.py": "c73ac7574c582d56dd988947e476f9d615d75786",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "blog-engine",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "ab57ed39-46dc-82f3-9596-819db0400086",
+      "source_branch": "gyy",
+      "source_commit": "9612ffff37072726292c77df0f4c6db2f8df1bbb",
+      "source_path": "tasks/gyy/blog-engine",
+      "destination": "tasks/finalpool/blog-engine",
+      "files": {
+        "docs/agent_system_prompt.md": "cadecba4bbd0d0f9fadf1cfc43892bb905efb9fd",
+        "docs/task.md": "11b5f36c5772adcea4ff202d862653159c90556d",
+        "evaluation/main.py": "8ad8ad13c97fe7bc7252bdb099221d613c9c3456",
+        "groundtruth_workspace/readme.txt": "1de574c1486ed5a8f488e3b975c1a445b6986840",
+        "initial_workspace/readme.txt": "2a1248ef2612c50d0e96f3847efb1cf03922930e",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "booking-system",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "5337ed39-46dc-8313-b5c2-811bb4d0018c",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/booking-system",
+      "destination": "tasks/finalpool/booking-system",
+      "files": {
+        "docs/agent_system_prompt.md": "9f31a9f20a8576fbbed62cd7c4ae87e70e755cf1",
+        "docs/task.md": "7a39ea59fd17d6e918b7196ec1a5d72abcca2860",
+        "docs/user_system_prompt.md": "6db1275608aa5347ba9ffc9686e89b553d649587",
+        "evaluation/main.py": "6233aa8b1ea587f2bed7d53cf8f4d2692a30a24e",
+        "groundtruth_workspace/readme.txt": "4585d8e79e9954bf5f34c4f80196d527d71ea6c7",
+        "initial_workspace/readme.txt": "96007f01eb708f5e1be3da52ceb877825ae022db",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "calendar-sync",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "6747ed39-46dc-827f-a8f3-01e507f32bbd",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/calendar-sync",
+      "destination": "tasks/finalpool/calendar-sync",
+      "files": {
+        "docs/agent_system_prompt.md": "a9686f317d8cbf9399ac00b8bdc903e50597fa58",
+        "docs/task.md": "9be622c99008e7e34d1c39b6145f87175d3c9076",
+        "docs/user_system_prompt.md": "76b7f760ce9a9a10d7277a233f7eae1c79c7422f",
+        "evaluation/main.py": "9b8b9bea63aa2ad9f1777128732ff80de97b5a39",
+        "groundtruth_workspace/readme.txt": "a07ba1f36254f8d5f3fd7439af7fc829eebc5a2a",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "canvas-automation",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "e287ed39-46dc-8338-8db9-01018d4c64b1",
+      "source_branch": "ruige",
+      "source_commit": "a6f3fba387f68acaf6517803e88b40a4a3c52658",
+      "source_path": "tasks/ruige/canvas-automation",
+      "destination": "tasks/finalpool/canvas-automation",
+      "files": {
+        "docs/agent_system_prompt.md": "57542673b49188ace285f62695180ca38460c3e0",
+        "docs/task.md": "c5909995cfec709d73b8d22317b5a6807b773430",
+        "evaluation/main.py": "c0511c9c52bf305918e9ee91131308c7fc369c50",
+        "initial_workspace/readme.txt": "da813cedf9c2a6c263ac78134b5632af19ed141a",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "canvas-grade-automation",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "c6e7ed39-46dc-8348-b324-013ae4afec5c",
+      "source_branch": "jl_dev",
+      "source_commit": "4e2b63f5dafce88b60886ed6e6af7bd9a8966296",
+      "source_path": "tasks/jl/canvas-grade-automation",
+      "destination": "tasks/finalpool/canvas-grade-automation",
+      "files": {
+        "docs/agent_system_prompt.md": "fc8abeded1bf75b46d99a7ff461386a6dda27f87",
+        "docs/task.md": "b4bbfddfe6550b2a68b44d449b22e14e08fb6123",
+        "evaluation/main.py": "2e5b6f752eff456a70316987ebdab6f265507f39",
+        "groundtruth_workspace/readme.txt": "6e09110842df2e9ce9485c99f8860c5b4099d827"
+      }
+    },
+    {
+      "task": "chat-bot",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "0a17ed39-46dc-83d4-91da-010a4a51118b",
+      "source_branch": "lv",
+      "source_commit": "0be3288e0fd4ae1f241d3ce9cc1c864ae2606d37",
+      "source_path": "tasks/lv/chat-bot",
+      "destination": "tasks/finalpool/chat-bot",
+      "files": {
+        "docs/agent_system_prompt.md": "93526c818769a2eb93b8100787270a9e24c095c1",
+        "docs/task.md": "333f77688bea51dbd2dc881b606d7caf92daa7cf",
+        "docs/user_system_prompt.md": "1655610d1ab930c63034e63449ed45edf0e68511",
+        "evaluation/main.py": "c8b7543e0f1b17c0c421ad8183b43bc7e1336bda",
+        "initial_workspace/readme.txt": "949b059ef5b74403f49adee71c724dfa49e87c2b",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "cms-builder",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "ad97ed39-46dc-83db-8b58-01019f349020",
+      "source_branch": "gyy",
+      "source_commit": "9612ffff37072726292c77df0f4c6db2f8df1bbb",
+      "source_path": "tasks/gyy/cms-builder",
+      "destination": "tasks/finalpool/cms-builder",
+      "files": {
+        "docs/agent_system_prompt.md": "3fd93f44036bcc7e00ff5a3cb4ba0d0df974e534",
+        "docs/task.md": "3e0263be849fa646d773661b1901d82d95bb9c51",
+        "docs/user_system_prompt.md": "7193c26ca6f2eb7e74680e2298823d32197ad9c2",
+        "evaluation/main.py": "84ccab21d4368d2ef25f2bdf62bb154288a984e7",
+        "groundtruth_workspace/readme.txt": "ad6f4c0740f549423822fe29e8bca71d6e8bbd56",
+        "initial_workspace/readme.txt": "ecea21fcefdd1dfb5df8918401e4383eebae7fbc",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "contact-manager",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "4367ed39-46dc-836b-9d8f-01e52ba2d12b",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/contact-manager",
+      "destination": "tasks/finalpool/contact-manager",
+      "files": {
+        "docs/agent_system_prompt.md": "37a564aaf9099c8cedb30fcf68ff96688e2611bd",
+        "docs/task.md": "047e004f43c5f76a2069e2027b65e740f1213acb",
+        "docs/user_system_prompt.md": "f61c99cd042d195a59bc1d378f63ab9a2924f9ce",
+        "evaluation/main.py": "8f2296d2d0b38234b96d07687c8d26d1a0e3beee",
+        "groundtruth_workspace/readme.txt": "56ed9150253f76819a49578b5447c0990160c654",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "content-manager",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "61e7ed39-46dc-831b-ac24-010dbcb502b2",
+      "source_branch": "yuxuan-dev",
+      "source_commit": "e82c8295f9506ced6862ab7f39048a731b48beb4",
+      "source_path": "tasks/yuxuan/content-manager",
+      "destination": "tasks/finalpool/content-manager",
+      "files": {
+        "docs/agent_system_prompt.md": "3416a4b47d329c938f120b6248e9b3e28d258b8e",
+        "docs/task.md": "02802002d11bbee5f45b22104cb33748889a8182",
+        "docs/user_system_prompt.md": "3da6f472407e19b4cebcaa0cfaa79c4333e49ee8",
+        "evaluation/main.py": "982a15a5b39b53f36910a059262fa96900acc75d",
+        "groundtruth_workspace/readme.txt": "44cb7891244e9588c9f1b0bce289eb4248e4b9ca",
+        "initial_workspace/readme.txt": "b620fa680180176c6fd35f999f5024c398c1773c",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "content-scheduler",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "9b67ed39-46dc-8225-93c1-811ab30e9514",
+      "source_branch": "gyy",
+      "source_commit": "9612ffff37072726292c77df0f4c6db2f8df1bbb",
+      "source_path": "tasks/gyy/content-scheduler",
+      "destination": "tasks/finalpool/content-scheduler",
+      "files": {
+        "docs/agent_system_prompt.md": "1e0c0a27995f9650cf4b2899ea778b873039f7f6",
+        "docs/task.md": "de4bf4aad451d8ac4656459035e0d9ad5d887fd9",
+        "docs/user_system_prompt.md": "341037927a67a56109c10f2b07cb6b8f7152c70d",
+        "evaluation/main.py": "1f76ffb0b29aa7b71ea73bcb1514e37cb9340cbd",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "coupon-manager",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "d4e7ed39-46dc-82db-b32b-01b0bd4067b5",
+      "source_branch": "fan-dev",
+      "source_commit": "8b90f34538e4e106eba103265efaa9a456be498c",
+      "source_path": "tasks/fan/coupon-manager",
+      "destination": "tasks/finalpool/coupon-manager",
+      "files": {
+        "docs/agent_system_prompt.md": "a4125f15caf53f4a7e5a9da98729e0fe012df463",
+        "docs/task.md": "d000140885bef28764fb67c9e8150f6582949e2f",
+        "evaluation/main.py": "123fa3d7df8f6f8037b8e2264e8c4f31c66a5666",
+        "groundtruth_workspace/readme.txt": "cb660dd46db076cff399b0037cf492388776aed3"
+      }
+    },
+    {
+      "task": "crm-system",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "cf97ed39-46dc-8362-bf0b-8121a160a120",
+      "source_branch": "lueyang-dev",
+      "source_commit": "bf8b9a1d25edd81b158db0bb7f49d8624348e74d",
+      "source_path": "tasks/lueyang/crm-system",
+      "destination": "tasks/finalpool/crm-system",
+      "files": {
+        "docs/agent_system_prompt.md": "aed247732dfcb2aa1e5ea9630626ca867282307e",
+        "docs/task.md": "e99bf9b1a7b9de74288af440f69db4847592ac62",
+        "docs/user_system_prompt.md": "3200c3655e06c0553894fe203e877dc8da945f25",
+        "evaluation/main.py": "b0218b569f70f338a79124893d017a14582b5f38",
+        "groundtruth_workspace/readme.txt": "fd607ce9183b1793dd474638dbd68a4ac8aa3521",
+        "initial_workspace/readme.txt": "862860d2ef59948fc1686d1d8ce95658943530c4",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "data-analytics",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "3d77ed39-46dc-83a8-a5da-01378cccf7a9",
+      "source_branch": "ruige",
+      "source_commit": "a6f3fba387f68acaf6517803e88b40a4a3c52658",
+      "source_path": "tasks/ruige/data-analytics",
+      "destination": "tasks/finalpool/data-analytics",
+      "files": {
+        "docs/agent_system_prompt.md": "30f7f40b714d40557a8ada656d89738fe37e3d35",
+        "docs/task.md": "fc59c3f6f70d04cc8619eacf7308d9aa008ab026",
+        "evaluation/main.py": "da13921e56f67ae3cb3cb803916fea1328a7509a",
+        "groundtruth_workspace/readme.txt": "a75ccdc4512d71a637add259c6bbcee983869014",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "data-validator",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "6477ed39-46dc-832a-9c5f-81cb35c193e6",
+      "source_branch": "yuzhen-dev",
+      "source_commit": "c68265dafe0a0eccc6e183ff96d1a3e5591a3d8b",
+      "source_path": "tasks/yuzhen/data-validator",
+      "destination": "tasks/finalpool/data-validator",
+      "files": {
+        "docs/agent_system_prompt.md": "4fdcc385006691101b328791c081dcff00f0eb52",
+        "docs/task.md": "43c54ce05bf411c675595b3531d8da5249793e9f",
+        "evaluation/main.py": "ec160b52e6c25a3b82ea801647627505220c41fa",
+        "initial_workspace/readme.txt": "4613c754e34d5d49ed8ccdfd523e5f9ed4619c81",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "deal-manager",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "d3b7ed39-46dc-82bc-8c69-0178644a5a67",
+      "source_branch": "lueyang-dev",
+      "source_commit": "bf8b9a1d25edd81b158db0bb7f49d8624348e74d",
+      "source_path": "tasks/lueyang/deal-manager",
+      "destination": "tasks/finalpool/deal-manager",
+      "files": {
+        "docs/agent_system_prompt.md": "822d0dce4136a7099d835616a2ad4e7dbabd83ea",
+        "docs/task.md": "485125d05365a3496ea634487f779aaf4ac54f0d",
+        "evaluation/main.py": "ca2d0cdee461c21f47136a1ea1acb1a080c4c734",
+        "groundtruth_workspace/readme.txt": "771c7bea48d247928eb5451fbbb1f744d58bfc60",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "deployment-tool",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "8f77ed39-46dc-83cc-b647-817280b1e57c",
+      "source_branch": "xiaochen_dev",
+      "source_commit": "20bfc73490dcf4029b92123b6055e076b7eb5dfa",
+      "source_path": "tasks/xiaochen/deployment-tool",
+      "destination": "tasks/finalpool/deployment-tool",
+      "files": {
+        "docs/agent_system_prompt.md": "439254e7f3f367bbdb78937473c1370faca127a0",
+        "docs/task.md": "d2ed062095391518fb6782a6cec664197ee1ce3a",
+        "docs/user_system_prompt.md": "0f8ca4f49eb0995292794fbe362a0a2faabf3fa1",
+        "evaluation/main.py": "f51f8d260c56e40e8f0ef31ede8abcf613398665",
+        "groundtruth_workspace/readme.txt": "059c7ef13be2d6f6922e45043f5a87da07d274da",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "email-campaign",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "3f17ed39-46dc-830c-9054-8191c85dfc43",
+      "source_branch": "lueyang-dev",
+      "source_commit": "bf8b9a1d25edd81b158db0bb7f49d8624348e74d",
+      "source_path": "tasks/lueyang/email-campaign",
+      "destination": "tasks/finalpool/email-campaign",
+      "files": {
+        "docs/agent_system_prompt.md": "b5571ff0b8b29deac98e697c5eb8e883a532f763",
+        "docs/task.md": "bfb291790bbf84957f9ced0f353ddd041e3bc8fb",
+        "docs/user_system_prompt.md": "d02fc5512ae724903ba89bd35ef57b57c49bbe72",
+        "evaluation/main.py": "3ad9498d28802ad26a2c4cd8f7b3505e5f2e97c7",
+        "groundtruth_workspace/readme.txt": "b594bff06f50288d1372cf0b869d924290ce8e8d",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "email-classification-system",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "fb77ed39-46dc-829d-a319-819b2ab76156",
+      "source_branch": "jl_dev",
+      "source_commit": "4e2b63f5dafce88b60886ed6e6af7bd9a8966296",
+      "source_path": "tasks/jl/email-classification-system",
+      "destination": "tasks/finalpool/email-classification-system",
+      "files": {
+        "docs/agent_system_prompt.md": "7358c0e4978c668ea8560853448a9a467ca48530",
+        "docs/task.md": "ef4d26b7131794d13dd51596e0cd445fa291e7b9",
+        "evaluation/main.py": "d59a313242de93a2dab55afc2ece5a861adae329",
+        "groundtruth_workspace/readme.txt": "1b84edb6030b5476891a6c0b2948996685c62344",
+        "initial_workspace/readme.txt": "7403c7b29cbc3b9db40503530736e3d49f9cfaea",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "error-tracker",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "6757ed39-46dc-839d-bc93-81b5efaad36a",
+      "source_branch": "xiaochen_dev",
+      "source_commit": "20bfc73490dcf4029b92123b6055e076b7eb5dfa",
+      "source_path": "tasks/xiaochen/error-tracker",
+      "destination": "tasks/finalpool/error-tracker",
+      "files": {
+        "docs/agent_system_prompt.md": "7edfe1654a2825a42d61880372c0abd701fb5edf",
+        "docs/task.md": "c405eeb6f1b98d809dbee2958bb85d3b061943d7",
+        "docs/user_system_prompt.md": "98124156820c91c9ee809b9442a4b52138f46abc",
+        "evaluation/main.py": "a5a871584aa65f2ffcbbe382c409baa16bdb3464",
+        "groundtruth_workspace/readme.txt": "889635f3d8493187c9551df574b31a6fe5ca5700"
+      }
+    },
+    {
+      "task": "expense-tracker",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "1a07ed39-46dc-8307-a57d-010beba18ec3",
+      "source_branch": "ruige",
+      "source_commit": "a6f3fba387f68acaf6517803e88b40a4a3c52658",
+      "source_path": "tasks/ruige/expense-tracker",
+      "destination": "tasks/finalpool/expense-tracker",
+      "files": {
+        "docs/agent_system_prompt.md": "dd1527c8e113eecde97aee2560abefa0b84b47a3",
+        "docs/task.md": "2d04cc17877d1478cfc19a16b7027502b44e07dd",
+        "docs/user_system_prompt.md": "f33b43ddad7e3c94292f11ce252d3e8b94f347ee",
+        "evaluation/main.py": "aa44f7e511c249d1af973b84864d65f3783080b1",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "feedback-collector",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "2397ed39-46dc-83e7-b3e1-81694f05d74a",
+      "source_branch": "lv",
+      "source_commit": "0be3288e0fd4ae1f241d3ce9cc1c864ae2606d37",
+      "source_path": "tasks/lv/feedback-collector",
+      "destination": "tasks/finalpool/feedback-collector",
+      "files": {
+        "docs/agent_system_prompt.md": "a2f93a5f687816bb7260a7df1eb8b3d0efcac228",
+        "docs/task.md": "0a80d28b35b96121a0fe41009bcfde09c8f16f08",
+        "docs/user_system_prompt.md": "1dcd2febfff0e0cf8983ea0d235a805020521ddb",
+        "evaluation/main.py": "987379d7c349b1082a48e3dcab79957f6ef6f684",
+        "initial_workspace/readme.txt": "fb367d1db387cabe5d03204fc154058af3d38565"
+      }
+    },
+    {
+      "task": "file-manager",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "0527ed39-46dc-83d3-bd76-01f646ea2599",
+      "source_branch": "ruige",
+      "source_commit": "a6f3fba387f68acaf6517803e88b40a4a3c52658",
+      "source_path": "tasks/ruige/file-manager",
+      "destination": "tasks/finalpool/file-manager",
+      "files": {
+        "docs/agent_system_prompt.md": "cbdafc0c1771b91fbb7d83108dbbde1fa740e2a6",
+        "docs/task.md": "e47e4d2eb2cf76d40e429233889c96121cfdd1b9",
+        "evaluation/main.py": "c2121537838967a339dac0eb02d379a68e783404",
+        "initial_workspace/readme.txt": "39066d1c18ce88edd90983c9a399f868509f68a5"
+      }
+    },
+    {
+      "task": "follow-up-reminder",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "5777ed39-46dc-821b-b3f5-81b1b3e68460",
+      "source_branch": "lueyang-dev",
+      "source_commit": "bf8b9a1d25edd81b158db0bb7f49d8624348e74d",
+      "source_path": "tasks/lueyang/follow-up-reminder",
+      "destination": "tasks/finalpool/follow-up-reminder",
+      "files": {
+        "docs/agent_system_prompt.md": "1179aefbab97d59e6d3630ee1156b159a023c167",
+        "docs/task.md": "793f1e2b6bbd40198ef47473d6b5a3b3b00d6fb4",
+        "docs/user_system_prompt.md": "da206470878d2fcd3036c98103e41374e8a00021",
+        "evaluation/main.py": "659cacbb0b821a3c19d3d60421adfda1dee7281d",
+        "groundtruth_workspace/readme.txt": "e53072f4489925e86ab63e9139ac46ea57a95c5b"
+      }
+    },
+    {
+      "task": "form-builder",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "b627ed39-46dc-8346-a8e6-816f884096ef",
+      "source_branch": "yuzhen-dev",
+      "source_commit": "c68265dafe0a0eccc6e183ff96d1a3e5591a3d8b",
+      "source_path": "tasks/yuzhen/form-builder",
+      "destination": "tasks/finalpool/form-builder",
+      "files": {
+        "docs/agent_system_prompt.md": "870eb246b060e8f27a0e88a6c2ddea1ba7926f47",
+        "docs/task.md": "c51655a9f857be1aa69df47713602e4bfc8910ff",
+        "evaluation/main.py": "b0d50f2cb2a54e4ae50220d09023200577f91886"
+      }
+    },
+    {
+      "task": "image-processor",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "08c7ed39-46dc-8307-b777-01cdabcf152f",
+      "source_branch": "wenshuo-dev",
+      "source_commit": "d11080ed8d65fb72eb32d9353cb20844b593f9e8",
+      "source_path": "tasks/wenshuo/image-processor",
+      "destination": "tasks/finalpool/image-processor",
+      "files": {
+        "docs/agent_system_prompt.md": "c738b9ebe133115b5536f7ee1d086218ca4e99b1",
+        "docs/task.md": "6f13328b1879ea0de0cceb14a4775d61b5116294",
+        "docs/user_system_prompt.md": "bbbda1442d34b6be91a733095116f343d5d66b90",
+        "evaluation/main.py": "1c088069188713e74fecccaa4f4e8f9eda7ab4f5",
+        "initial_workspace/readme.txt": "72e4d939567bf3e5f36df385066aece2b804c516",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "invoice-generator",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "6647ed39-46dc-824a-9f85-01a1438a5cd3",
+      "source_branch": "yuzhen-dev",
+      "source_commit": "c68265dafe0a0eccc6e183ff96d1a3e5591a3d8b",
+      "source_path": "tasks/yuzhen/invoice-generator",
+      "destination": "tasks/finalpool/invoice-generator",
+      "files": {
+        "docs/agent_system_prompt.md": "c293d75e1e1356dbf45b01b624684863e7eac1b5",
+        "docs/task.md": "a474010b52142c80d6819c6fd3325ee1c3c6e1a9",
+        "evaluation/main.py": "3ee457d91f4bb51e4916a8c2da8f36bccf92f2b8",
+        "initial_workspace/readme.txt": "440f4424b1dd8fe42fe9b9482f1581305e383376"
+      }
+    },
+    {
+      "task": "load-balancer",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "cb47ed39-46dc-83f6-867d-81b3f34ee245",
+      "source_branch": "zhaochen",
+      "source_commit": "b5f9cc4f79bb9218e40c0293ab9ec4e90352a626",
+      "source_path": "tasks/zhaochen/load-balancer",
+      "destination": "tasks/finalpool/load-balancer",
+      "files": {
+        "docs/agent_system_prompt.md": "1c2b01c2794000ece302b598364fe2aed79bf7f8",
+        "docs/task.md": "7c0a385ca9ec28286b83140ca60494e2644753bd",
+        "evaluation/main.py": "d052e55c9bf85e7a4d66d51f8d71b35cc728c4c5",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "monitoring-agent",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "2177ed39-46dc-83f4-97fb-01afc1102d8f",
+      "source_branch": "xiaochen_dev",
+      "source_commit": "20bfc73490dcf4029b92123b6055e076b7eb5dfa",
+      "source_path": "tasks/xiaochen/monitoring-agent",
+      "destination": "tasks/finalpool/monitoring-agent",
+      "files": {
+        "docs/agent_system_prompt.md": "f1d59a5d391b5761835db741f6a942c01c27653a",
+        "docs/task.md": "eece2322fe63c72a3c0ea9f1df8b434137c14e90",
+        "evaluation/main.py": "3363334252f44878e898d7a4fae802dd6844e231",
+        "groundtruth_workspace/readme.txt": "34bcbbe1f6f6f96c42d98b8ceb2ad5eed4cd3200",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "network-analyzer",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "59b7ed39-46dc-83b4-a6cb-81878bb79b41",
+      "source_branch": "yuxuan-dev",
+      "source_commit": "e82c8295f9506ced6862ab7f39048a731b48beb4",
+      "source_path": "tasks/yuxuan/network-analyzer",
+      "destination": "tasks/finalpool/network-analyzer",
+      "files": {
+        "docs/agent_system_prompt.md": "69f6a79bc99e06a3474d552900a8b1925a668d50",
+        "docs/task.md": "474295ab9a63e34b404e4fbf40458e2f8c388663",
+        "evaluation/main.py": "38306e8f69d42cb0c26a07c00ebeeb340b2b0ffd"
+      }
+    },
+    {
+      "task": "order-processor",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "2b87ed39-46dc-828d-ad9e-8172850bcf2a",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/order-processor",
+      "destination": "tasks/finalpool/order-processor",
+      "files": {
+        "docs/agent_system_prompt.md": "551b26678450a3109da2f021331e5c7b47340e5c",
+        "docs/task.md": "80c3094dc46fd6277a3edc355ba369dff9908fea",
+        "evaluation/main.py": "d7be8a27076fd29d9800c597607bf995b0b4d3ca",
+        "initial_workspace/readme.txt": "9bc4c8c2f543a3e00f2aaf52d3cac3fc4d61a186"
+      }
+    },
+    {
+      "task": "payment-processor",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "c987ed39-46dc-824a-ac7b-01a5a89107c9",
+      "source_branch": "yuzhen-dev",
+      "source_commit": "c68265dafe0a0eccc6e183ff96d1a3e5591a3d8b",
+      "source_path": "tasks/yuzhen/payment-processor",
+      "destination": "tasks/finalpool/payment-processor",
+      "files": {
+        "docs/agent_system_prompt.md": "2dac5ae1038b129bb721bfffbdf774822956de98",
+        "docs/task.md": "7ab01099d715c4b3a643280464582fabfd590e32",
+        "docs/user_system_prompt.md": "fadb1bca67b2a0e7869ca5302fa2d413386506ab",
+        "evaluation/main.py": "7b815ec12ed6cd461921ec5d3f0293b21b16dace",
+        "groundtruth_workspace/readme.txt": "f0bbd0d0a6729357f09f78d2e4a809a66f481d55"
+      }
+    },
+    {
+      "task": "pdf-report-generator",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "a387ed39-46dc-82b3-8aab-01e9f77c069d",
+      "source_branch": "jl_dev",
+      "source_commit": "4e2b63f5dafce88b60886ed6e6af7bd9a8966296",
+      "source_path": "tasks/jl/pdf-report-generator",
+      "destination": "tasks/finalpool/pdf-report-generator",
+      "files": {
+        "docs/agent_system_prompt.md": "62db8dc075cda6da4f3f0c3fa8b373524d32211b",
+        "docs/task.md": "2b55c6adc7323f8e45d313cffc30380c9ea53442",
+        "docs/user_system_prompt.md": "1c02cf84b856db4600d16eacd13e06af26c73af7",
+        "evaluation/main.py": "d81995c4d247dc1339c63c9babbd0c1fda79e1a8",
+        "groundtruth_workspace/readme.txt": "11350ab1898ef9b63e7ecba0d78fbdbbc8e44123",
+        "initial_workspace/readme.txt": "62aa6c0fa7688557012af61025fa576a73c57812"
+      }
+    },
+    {
+      "task": "permission-manager",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "1b57ed39-46dc-8377-9405-015deb8e668e",
+      "source_branch": "yuzhen-dev",
+      "source_commit": "c68265dafe0a0eccc6e183ff96d1a3e5591a3d8b",
+      "source_path": "tasks/yuzhen/permission-manager",
+      "destination": "tasks/finalpool/permission-manager",
+      "files": {
+        "docs/agent_system_prompt.md": "6ea4a757b1c5355e13fd8c60a1112a390ef734ee",
+        "docs/task.md": "fc0d74d29fd77c1b941be474d7564842cdae8093",
+        "evaluation/main.py": "30f2138eb459341c7f24a969ca6647c86084fb7d",
+        "initial_workspace/readme.txt": "01a1d345896fa4f6daff621e073d14f082d718ef",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "personalization-service",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "fce7ed39-46dc-8222-8a68-813bd13de5f0",
+      "source_branch": "lv",
+      "source_commit": "0be3288e0fd4ae1f241d3ce9cc1c864ae2606d37",
+      "source_path": "tasks/lv/personalization-service",
+      "destination": "tasks/finalpool/personalization-service",
+      "files": {
+        "docs/agent_system_prompt.md": "a5a746fd57bd52ff20e8801bf6a32ed8e39d375a",
+        "docs/task.md": "6bdbf2bd286948414a732205a502c9e06336ee2b",
+        "evaluation/main.py": "75683b4a6baacc47daf8991e7a84e532dfd0be1e",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "price-tracker",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "c077ed39-46dc-82ed-9657-81625c60ce77",
+      "source_branch": "fan-dev",
+      "source_commit": "8b90f34538e4e106eba103265efaa9a456be498c",
+      "source_path": "tasks/fan/price-tracker",
+      "destination": "tasks/finalpool/price-tracker",
+      "files": {
+        "docs/agent_system_prompt.md": "4d38c4f2c9daeea975f76e7f701d2d536c997d7e",
+        "docs/task.md": "66908fff5310e6ab65f9882c44cc71568715974e",
+        "evaluation/main.py": "b6c6f37202e826e8444fc223b6e82c7cc3e2d9c2",
+        "groundtruth_workspace/readme.txt": "1617067aea180d556b21366e720b3e3c99b10f8b"
+      }
+    },
+    {
+      "task": "product-catalog",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "f807ed39-46dc-83f7-b872-81bfe92b9197",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/product-catalog",
+      "destination": "tasks/finalpool/product-catalog",
+      "files": {
+        "docs/agent_system_prompt.md": "d3a114a3596772e5ac400dc35fdc29d4e96d365a",
+        "docs/task.md": "c246972a18fef82bf5ab87e73b7e3dd4c0ddced1",
+        "docs/user_system_prompt.md": "b8e7ce47c5fd73414624e52974ce17baefe827e3",
+        "evaluation/main.py": "aa5ad4fee1fa6eb3248c4003f8848f3d6075344e",
+        "groundtruth_workspace/readme.txt": "15a9147f4513299969477158e87bf807f5edb214",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "qr-generator",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "5dd7ed39-46dc-834f-bb16-01b5ea239ade",
+      "source_branch": "junxian_dev",
+      "source_commit": "96bbc11b6fc701d07d961aaf070c434fccd1794f",
+      "source_path": "tasks/junxian/qr-generator",
+      "destination": "tasks/finalpool/qr-generator",
+      "files": {
+        "docs/agent_system_prompt.md": "8db26807ba38149e429f8f4aba83c8d011541d63",
+        "docs/task.md": "2b426d9a7901bbf0d468d3f9fa22dafcf2cd008c",
+        "docs/user_system_prompt.md": "e90d40478fd954df2b7c9548ce56895fd193881b",
+        "evaluation/main.py": "c973acb75e915c0b66a0a8767c1759dc5874e61a",
+        "groundtruth_workspace/readme.txt": "c732c9722d42fe395597d1a58f4b14dae8ae4a85",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "reminder-service",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "d567ed39-46dc-823e-990b-815bb074c19b",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/reminder-service",
+      "destination": "tasks/finalpool/reminder-service",
+      "files": {
+        "docs/agent_system_prompt.md": "e445c597a9e7a5d2de67a04579636694f3180d73",
+        "docs/task.md": "6d1f79bc7d57d98706b602af5f8a106237707ea8",
+        "evaluation/main.py": "463abec43dab7601b7bfa2ae5fd495ab258c9e22",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "sales-pipeline",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "a477ed39-46dc-8356-97a2-011c1187f11c",
+      "source_branch": "lueyang-dev",
+      "source_commit": "bf8b9a1d25edd81b158db0bb7f49d8624348e74d",
+      "source_path": "tasks/lueyang/sales-pipeline",
+      "destination": "tasks/finalpool/sales-pipeline",
+      "files": {
+        "docs/agent_system_prompt.md": "2dd7a0dc2d72ecc26c5747d30a40ee5de3786708",
+        "docs/task.md": "683835d0289a34bbda8e6abd902eae10a552aa07",
+        "evaluation/main.py": "bef059eca8e7d6055ae90d8d89af5eec90a8fc64"
+      }
+    },
+    {
+      "task": "search-engine",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "7077ed39-46dc-8375-9cdd-010728f87582",
+      "source_branch": "wenshuo-dev",
+      "source_commit": "d11080ed8d65fb72eb32d9353cb20844b593f9e8",
+      "source_path": "tasks/wenshuo/search-engine",
+      "destination": "tasks/finalpool/search-engine",
+      "files": {
+        "docs/agent_system_prompt.md": "ee8bd1152adaa1febee6a545afe869f82218066d",
+        "docs/task.md": "373d85d588537e49d0a006a3004ae261dfe44acd",
+        "docs/user_system_prompt.md": "920bda31ecd9b20ef8ecab98034443badca8c004",
+        "evaluation/main.py": "2bbc1fbf452f20340ee486184e43195cbc5a898d",
+        "groundtruth_workspace/readme.txt": "3a498c55ca910a6ba023467dcc39471debdf8e5c",
+        "initial_workspace/readme.txt": "82aad236774f14678654ac72ce6115319d3158ab",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "security-scanner",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "b1c7ed39-46dc-82e4-8df6-814ed8c5d755",
+      "source_branch": "xiaochen_dev",
+      "source_commit": "20bfc73490dcf4029b92123b6055e076b7eb5dfa",
+      "source_path": "tasks/xiaochen/security-scanner",
+      "destination": "tasks/finalpool/security-scanner",
+      "files": {
+        "docs/agent_system_prompt.md": "e745356d4926ddb8bc3e5c0b962d40db2fee99ba",
+        "docs/task.md": "1199f9a9047109e31a6032683e31b83e2758b0e7",
+        "evaluation/main.py": "aa598887d36c39d12ee0900fd4e80f42647d40ef",
+        "groundtruth_workspace/readme.txt": "8c0812f9acde523b2ec33a95b11ea343a4923a5c",
+        "initial_workspace/readme.txt": "78119296337a3f0852b581afc89b037810e9ce26"
+      }
+    },
+    {
+      "task": "sentiment-analyzer",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "1987ed39-46dc-8321-a84b-818c16a276f3",
+      "source_branch": "lv",
+      "source_commit": "0be3288e0fd4ae1f241d3ce9cc1c864ae2606d37",
+      "source_path": "tasks/lv/sentiment-analyzer",
+      "destination": "tasks/finalpool/sentiment-analyzer",
+      "files": {
+        "docs/agent_system_prompt.md": "15552e6fa79e783c9a3f6ffe95201998693e3110",
+        "docs/task.md": "8fae54191c25c52f8dc5c55760896acb756cec57",
+        "evaluation/main.py": "e1d8d5a33a9891857e36f7798e9d6094546ffd69",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "shipment-tracker",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "cab7ed39-46dc-82ac-9295-814ab2fb3be7",
+      "source_branch": "junteng_dev",
+      "source_commit": "4ab0c5415824d799c3457a26482f9b794c7e9e93",
+      "source_path": "tasks/junteng/shipment-tracker",
+      "destination": "tasks/finalpool/shipment-tracker",
+      "files": {
+        "docs/agent_system_prompt.md": "8ffb5d89c371aa407343c2939c66801f06efedc0",
+        "docs/task.md": "514db2bd7b8dc61995970cd1e2e3041c9f06def9",
+        "evaluation/main.py": "62b0f5dee47a625768c19307ea01c59439a65d90"
+      }
+    },
+    {
+      "task": "social-publisher",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "3f37ed39-46dc-8335-b815-01f18426a69e",
+      "source_branch": "gyy",
+      "source_commit": "9612ffff37072726292c77df0f4c6db2f8df1bbb",
+      "source_path": "tasks/gyy/social-publisher",
+      "destination": "tasks/finalpool/social-publisher",
+      "files": {
+        "docs/agent_system_prompt.md": "9cd9ceb6a1c32565473edc6d9e50f4418e4b8c9c",
+        "docs/task.md": "de9b502f7043c52a7149825db48ce07bc1d98e65",
+        "evaluation/main.py": "9afe0bc2d3bb40a16b57afc938ad146054d0e9f1",
+        "initial_workspace/readme.txt": "a85c0f309aeb3838e34de8c3cbc7c5de259fcd7d",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "subtitle-generator",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "c5d7ed39-46dc-8321-bc8f-01e187827166",
+      "source_branch": "haoze",
+      "source_commit": "e0072cf979548c56984072cd76f529c7beea59b2",
+      "source_path": "tasks/haoze/subtitle-generator",
+      "destination": "tasks/finalpool/subtitle-generator",
+      "files": {
+        "docs/agent_system_prompt.md": "c966720ba6f26eed7ade307faaa6059958a87b0b",
+        "docs/task.md": "650b51bb511a480b329a512db103f10c17daddce",
+        "docs/user_system_prompt.md": "87759b275740731c790fa35e744418b028f75ce7",
+        "evaluation/main.py": "f79bcbb1b0aaeb17d4aacd6be21239e28b6345ef",
+        "groundtruth_workspace/readme.txt": "76df0c8ad9a6eba7fa81e3cbf44ebdc2345b2813",
+        "initial_workspace/readme.txt": "83a4d84b908998328e45ee890e19f9230b12f2d6"
+      }
+    },
+    {
+      "task": "task-scheduler",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "0be7ed39-46dc-8259-8b65-015eeca09861",
+      "source_branch": "yuxuan-dev",
+      "source_commit": "e82c8295f9506ced6862ab7f39048a731b48beb4",
+      "source_path": "tasks/yuxuan/task-scheduler",
+      "destination": "tasks/finalpool/task-scheduler",
+      "files": {
+        "docs/agent_system_prompt.md": "a23389721fb17bbca0c98f786025f0a55cac0374",
+        "docs/task.md": "0df5feb41d8e485181589d629e13008ca6b8a843",
+        "evaluation/main.py": "07f1544b37d8c9e252cd49831d4f8f126deabf1b"
+      }
+    },
+    {
+      "task": "template-engine",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "d397ed39-46dc-825c-a0dd-01e0030f929f",
+      "source_branch": "zhaochen",
+      "source_commit": "b5f9cc4f79bb9218e40c0293ab9ec4e90352a626",
+      "source_path": "tasks/zhaochen/template-engine",
+      "destination": "tasks/finalpool/template-engine",
+      "files": {
+        "docs/agent_system_prompt.md": "f8ebcb9a7522610c646696f1886e73a93dc4303e",
+        "docs/task.md": "639da1accc77ad51ec2b00e1db57e01cee30638d",
+        "evaluation/main.py": "e8fc0443dbbf92f6ab126837ba02d9981b8c3d22"
+      }
+    },
+    {
+      "task": "translation-api",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "4557ed39-46dc-8237-a6d7-8181875a9278",
+      "source_branch": "junxian_dev",
+      "source_commit": "96bbc11b6fc701d07d961aaf070c434fccd1794f",
+      "source_path": "tasks/junxian/translation-api",
+      "destination": "tasks/finalpool/translation-api",
+      "files": {
+        "docs/agent_system_prompt.md": "0f764f434788638ec67717e2ef5fe4d533f1a277",
+        "docs/task.md": "6e1f7dbd9f10355b889bbd298d4f04184fae2963",
+        "evaluation/main.py": "9393c988c7ae582066b8ce2ee3bab42ee03ffceb",
+        "initial_workspace/readme.txt": "66f7f8d2aa9f3a8e12a8b2ca7596551f6b7b6759",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    },
+    {
+      "task": "video-trimmer",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "daa7ed39-46dc-82f0-a282-818327bd199e",
+      "source_branch": "haoze",
+      "source_commit": "e0072cf979548c56984072cd76f529c7beea59b2",
+      "source_path": "tasks/haoze/video-trimmer",
+      "destination": "tasks/finalpool/video-trimmer",
+      "files": {
+        "docs/agent_system_prompt.md": "61294abce5e93ca8ad31b6a6d4b9b731e60f9676",
+        "docs/task.md": "4175bc67f11e776b59c8bbc94a08f9215f11eadd",
+        "evaluation/main.py": "16da2f57072e2c2d5c983149b8010738f912de61",
+        "initial_workspace/readme.txt": "fe2b540b9b50a52946134141edc3563c95c5ea07"
+      }
+    },
+    {
+      "task": "voice-processor",
+      "status": "implemented",
+      "status_source": "Task Tracker / Task Status Table",
+      "notion_page_id": "9327ed39-46dc-83dc-8298-815385f6f57a",
+      "source_branch": "lv",
+      "source_commit": "0be3288e0fd4ae1f241d3ce9cc1c864ae2606d37",
+      "source_path": "tasks/lv/voice-processor",
+      "destination": "tasks/finalpool/voice-processor",
+      "files": {
+        "docs/agent_system_prompt.md": "18f5747c4501733029338f2a5da8bcce069850da",
+        "docs/task.md": "4a07ed721358b824dc6f6f730a1501800a243718",
+        "docs/user_system_prompt.md": "93cadbb437abedce8fcb235c4ce1741439bba9a3",
+        "evaluation/main.py": "2e91016fe65ba9d74a5f491211a477f9a139a305",
+        "preprocess/main.py": "9b394352cab8316b37f15f0172e79d0e7e629e9e"
+      }
+    }
+  ]
+}
